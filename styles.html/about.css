@@ -1,0 +1,364 @@
+@font-face {
+  font-family: GilroyBold;
+  src: url(../fonts/Gilroy-Bold.ttf);
+}
+
+@font-face {
+  font-family: GilroyMedium;
+  src: url(../fonts/Gilroy-Medium.ttf);
+}
+
+@font-face {
+  font-family: GilroySemiBold;
+  src: url(../fonts/Gilroy-SemiBold.ttf);
+}
+
+@font-face {
+  font-family: Roboto-regular;
+  src: url(../fonts/Roboto-Regular.ttf);
+}
+
+img{
+  width: 100%;
+}
+.dropdown:hover .dropdown-contents{
+  display: grid;
+}
+.post{
+  display: flex;
+  justify-content: space-around;
+  min-height: 119px;
+  align-items: center;
+}
+.menu-items{
+  display: flex;
+  justify-content: center;
+  gap:80px ;
+  text-decoration: none;
+  list-style-type: none;
+}
+.dropdown {
+  font-family: 'GilroyMedium';
+  color: black;
+  font-size: 19px;
+  line-height: 19px;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+}
+
+.dropdown .dropdown-contents {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  box-shadow: 3px 3px 7px 1px #0000009e;
+  min-width: 200px;
+  min-height: 70px;
+
+}
+
+.dropdown-contents a {
+  color: black;
+  text-decoration: none;
+  font-family: 'GilroyMedium';
+  text-align: left;
+}
+
+.dropdown-contents .items {
+  display: block;
+  color: black;
+  padding: 15px 25px;
+  text-decoration: none;
+  line-height: 25.2px;
+  background-color: white;
+  border-bottom: 1px solid #ccc;
+}
+
+li a:hover{
+  color: #05A93D
+}
+
+.dropdown-item{
+  font-family: 'GilroyMedium';
+  font-size: 17px;
+}
+.dropdown-menu{
+  box-shadow: 3px 3px 7px 1px #0000009e;
+  max-width: 276px;
+}
+.navbar-expand-lg .navbar-collapse{
+  flex-direction: column;
+} 
+
+.dropdown-menu a{
+  white-space: normal;
+}
+.drp-train{
+ min-width: 291px !important;
+}
+
+
+
+/* .dropdown-contents .items {
+  display: block;
+  font-family: 'GilroyMedium';
+  font-size: 19px;
+  color: black;
+  padding: 15px 25px;
+  text-decoration: none;
+  line-height: 25.2px;
+  background-color: white;
+  border-bottom: 1px solid #ccc;
+} */
+ /* .dropdown-contents {
+  display: block;
+  background-color: #f9f9f9;
+  box-shadow: 3px 3px 7px 1px #0000009e;
+  min-width: 200px;
+  min-height: 70px;
+} */
+
+/* .nav-item .dropdown-contents{
+   display: none;
+} */
+
+.title{
+  background-image: url("../images/Group\ 481830.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  padding: 9rem 0;
+  max-height: 335px
+}
+.show-green {
+  color: #05A93D;
+  line-height: 63px;
+   font-family: 'GilroyBold';
+}
+.head{
+  display: flex;
+  padding-left: 654px;
+}
+.title-green{
+  flex-basis: 50%;
+  font-size: 50px;
+}
+
+
+.title-para p{
+  color: #777777;
+  font-family: 'GilroyMedium';
+  font-size: 16px;
+  line-height: 28px;
+  letter-spacing: 0.02em;
+  max-width: 1200px;
+  min-height: 140px;
+  padding: 82px 0 ;
+  margin-left: 180px;
+}
+.about-emergent{
+   border: none;
+  border-radius: 10px;
+  min-width: 335px;
+  min-height: 341px;
+  box-shadow: 3px 3px 7px 1px grey;
+}
+.about-symbol{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  column-gap: 26px;
+  max-width: 1610px;
+  padding: 0 60px 60px;
+  margin: 0 auto;
+}
+.about-emergent p{
+  font-size: 17px;
+  font-family: 'GilroyMedium';
+  letter-spacing: 0.02em;
+  line-height: 26px;
+  color: #777777;
+  padding: 30px 27px 31px 33px;
+}
+.tree{
+  max-width: 86px;
+  max-height: 86px;
+}
+.about-emergent h3{
+ font-size: 21px;
+  padding-top: 23px;
+  padding-left: 33px;
+  line-height: 100%;
+  letter-spacing: 0.02em;
+  font-family: 'GilroySemiBold';
+}
+.about-emergent img{
+  padding: 32px 0px 0px 33px;
+}
+.sub-para p{ 
+  color: #777777;
+  font-family: 'GilroyMedium';
+  font-size: 16px;
+  line-height: 28px;
+  letter-spacing: 0.02em;
+  max-width: 1200px;
+  min-height: 140px;
+  padding: 18px 0;
+  margin-left: 180px;
+}
+
+.sub2-para h3{
+  font-family: 'GilroySemiBold';
+  color: #444444;
+  font-size: 23px;
+  line-height: 28px;
+  letter-spacing: 0.02em;
+  max-width:712px;
+  min-height: 28px;
+  padding: 18px 0;
+  margin-left: 180px;
+}
+
+.sub3-para p{
+  color: #777777;
+  font-family: 'GilroyMedium';
+  font-size: 16px;
+  line-height: 28px;
+  max-width: 1200px;
+  min-height: 84px;
+  padding: 18px 0;
+  margin-left: 180px;
+}
+
+.sub4-para h3{
+  font-family: 'GilroySemiBold';
+  color: #444444;
+  font-size: 23px;
+  line-height: 28px;
+  letter-spacing: 0.02em;
+  max-width:712px;
+  min-height: 28px;
+  padding: 18px 0;
+  margin-left: 180px;
+}
+
+.sub5-para p{
+  color: #777777;
+  font-family: 'GilroyMedium';
+  font-size: 16px;
+  line-height: 28px;
+  max-width: 1200px;
+  min-height: 84px;
+  padding: 18px 0;
+  margin-left: 180px;
+  padding-bottom: 126px;
+}
+b{
+  font-family: 'GilroySemiBold';
+  color: #444444;
+}
+
+.about-logo img{
+  max-width: 230px;
+  max-height: 65px;
+}
+
+footer{
+  background-color: #05A93D;
+  display: flex;
+  width: 100%;
+  min-height: 412px;
+}
+.about-logo{
+  text-align: center;
+  padding-top: 65px;
+}
+.about-logo img{
+  max-width: 229px;
+    max-height: 64.22px;
+    margin-bottom: 10.78px;
+}
+.about-menu{
+  display: flex;
+  list-style-type: none;
+  gap: 70px;
+  justify-content: center;
+  color: white;
+  letter-spacing: 0.10em;
+  margin-bottom: 41px;
+}
+.about-menu li{
+  font-family: 'GilroyMedium';
+  font-size: 17px;
+  margin-top: 30px;
+}
+.about-social{
+  display: flex;
+  list-style-type: none;
+  gap: 10px;
+  justify-content: center;
+  padding-top: 19px;
+}
+.about-social li{
+  border: 1px solid #f67c01;
+  border-radius: 50%;
+  background-color: #f67c01;
+  min-width: 39.4px;
+}
+
+.facebook{
+  padding-top: 5px;
+  padding-left: 15px;
+  min-width: 37.81px;
+  min-height: 37.81px;
+}
+.facebook img{
+  max-width: 6.86px;
+}
+.twtr{
+  padding-top:5px ;
+  padding-left: 11px ;
+  min-width: 37.81px;
+  min-height: 37.81px;
+}
+.twtr img{
+  max-width: 12.81px;
+
+}
+
+.instagram{
+  padding-top:5px ;
+  padding-left: 12px ;
+  min-width: 37.81px;
+  min-height: 37.81px;
+}
+.instagram img{
+  max-width: 12.91px;
+}
+.ytb{
+  padding-top:5px ;
+  padding-left: 13px ;
+   min-width: 37.81px;
+  min-height: 37.81px;
+}
+.ytb img{
+  max-width: 11px;
+}
+.about-content{
+  display: flex;
+  justify-content: center;
+  padding-top: 41px;
+  padding-bottom: 43px;
+  color: white;
+  letter-spacing: 0.013em;
+   border-top: 1px solid white;
+}
+.about-content p{
+   font-family: 'GilroyMedium';
+   font-size: 14px;
+   min-width: 485px;
+   margin-left: 94px;
+} 
+
+ 
+
+
+
